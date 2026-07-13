@@ -1,61 +1,61 @@
 {
-  "hash": "65df333f",
-  "configHash": "283f8169",
-  "lockfileHash": "3160c908",
-  "browserHash": "fd36ea3b",
+  "hash": "8547585b",
+  "configHash": "291ea4f9",
+  "lockfileHash": "7c9f53d8",
+  "browserHash": "3d981c9e",
   "optimized": {
     "vue": {
       "src": "../../../../node_modules/vue/dist/vue.runtime.esm-bundler.js",
       "file": "vue.js",
-      "fileHash": "1966f460",
+      "fileHash": "9c8d8744",
       "needsInterop": false
     },
     "vitepress > @vue/devtools-api": {
-      "src": "../../../../node_modules/.pnpm/@vue+devtools-api@7.7.9/node_modules/@vue/devtools-api/dist/index.js",
+      "src": "../../../../node_modules/@vue/devtools-api/dist/index.js",
       "file": "vitepress___@vue_devtools-api.js",
-      "fileHash": "22af4038",
+      "fileHash": "31444472",
       "needsInterop": false
     },
     "vitepress > @vueuse/core": {
-      "src": "../../../../node_modules/.pnpm/@vueuse+core@12.8.2/node_modules/@vueuse/core/index.mjs",
+      "src": "../../../../node_modules/@vueuse/core/index.mjs",
       "file": "vitepress___@vueuse_core.js",
-      "fileHash": "fee48dfd",
+      "fileHash": "490cfff4",
       "needsInterop": false
     },
     "vitepress > @vueuse/integrations/useFocusTrap": {
-      "src": "../../../../node_modules/.pnpm/@vueuse+integrations@12.8.2_focus-trap@7.8.0/node_modules/@vueuse/integrations/useFocusTrap.mjs",
+      "src": "../../../../node_modules/@vueuse/integrations/useFocusTrap.mjs",
       "file": "vitepress___@vueuse_integrations_useFocusTrap.js",
-      "fileHash": "c33f1b4a",
+      "fileHash": "c028244f",
       "needsInterop": false
     },
     "vitepress > mark.js/src/vanilla.js": {
-      "src": "../../../../node_modules/.pnpm/mark.js@8.11.1/node_modules/mark.js/src/vanilla.js",
+      "src": "../../../../node_modules/mark.js/src/vanilla.js",
       "file": "vitepress___mark__js_src_vanilla__js.js",
-      "fileHash": "8b691687",
+      "fileHash": "8530a7d7",
       "needsInterop": false
     },
     "vitepress > minisearch": {
-      "src": "../../../../node_modules/.pnpm/minisearch@7.2.0/node_modules/minisearch/dist/es/index.js",
+      "src": "../../../../node_modules/minisearch/dist/es/index.js",
       "file": "vitepress___minisearch.js",
-      "fileHash": "140cc946",
+      "fileHash": "42b4d819",
       "needsInterop": false
     },
     "nprogress-v2/dist/index.js": {
-      "src": "../../../../node_modules/.pnpm/nprogress-v2@1.1.10/node_modules/nprogress-v2/dist/index.js",
+      "src": "../../../../node_modules/nprogress-v2/dist/index.js",
       "file": "nprogress-v2_dist_index__js.js",
-      "fileHash": "2b36cb05",
+      "fileHash": "0fa6d04f",
       "needsInterop": true
     },
     "canvas-confetti": {
-      "src": "../../../../node_modules/.pnpm/canvas-confetti@1.9.4/node_modules/canvas-confetti/dist/confetti.module.mjs",
+      "src": "../../../../node_modules/canvas-confetti/dist/confetti.module.mjs",
       "file": "canvas-confetti.js",
-      "fileHash": "e804ae17",
+      "fileHash": "dd838cc0",
       "needsInterop": false
     }
   },
   "chunks": {
-    "chunk-O2M2NZNN": {
-      "file": "chunk-O2M2NZNN.js"
+    "chunk-TIOJJDAG": {
+      "file": "chunk-TIOJJDAG.js"
     },
     "chunk-XKDLJUKD": {
       "file": "chunk-XKDLJUKD.js"

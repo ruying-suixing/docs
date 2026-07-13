@@ -18,7 +18,7 @@ export default defineConfig({
       'script',
       {
         defer: "true",
-        src: 'https://stai.rusin.lol/script.js',
+        src: 'https://stai.rusin7.com/script.js',
         'data-website-id': '7b39eada-5c85-4442-ac98-4bbe14458b14'
       }
     ],
@@ -26,7 +26,7 @@ export default defineConfig({
       'script',
       {
         src: 'https://giscus.app/client.js',
-        'data-repo': 'ruying-suixing/docs',
+        'data-repo': 'ruying-suixing/blog',
         'data-repo-id': 'R_kgDORLK1GA',
         'data-category': 'Announcements',
         'data-category-id': 'DIC_kwDORLK1GM4C-NMs',
@@ -59,7 +59,7 @@ export default defineConfig({
   cleanUrls: true,
   metaChunk: true,
   sitemap: {
-    hostname: 'https://docs.rusin.lol'
+    hostname: 'https://docs.rusin7.com'
   },
   themeConfig: {
     logo: '/favicon.ico',
@@ -74,7 +74,7 @@ export default defineConfig({
       },
       { 
         text: '更多',
-        link: 'https://blog.rusin.lol'
+        link: 'https://blog.rusin7.com'
       }
     ],
     sidebar: [
