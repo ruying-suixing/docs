@@ -1,11 +1,19 @@
-/* 覆盖全局基础字体 */
-:root {
-    --vp-font-family-base: "LXGW WenKai Screen", system-ui, -apple-system, sans-serif;
-  /* 代码字体如果也要改可以加 */
-    --vp-font-family-mono: "LXGW WenKai Screen", monospace;
+/* 覆盖 lwsw 全局字体，仅给普通正文文字生效，排除公式 */
+:root .vp-doc :not(.katex):not(.katex *):not(mjx-container):not(mjx-container *) {
+  font-family: "LXGW WenKai Screen", system-ui, -apple-system, sans-serif !important;
+}
+/* 公式使用正文字号，避免 MathJax SVG 被全局样式拉伸到整个屏幕。 */
+.vp-doc mjx-container {
+  /* MathJax SVG 的宽高使用 ex，需固定为数学字体，避免中文字体的 ex 指标把公式缩小。 */
+  font-family: "Times New Roman", serif !important;
+  font-size: 1em !important;
+  line-height: normal;
 }
 
-/* 兜底强制全局文字 */
-body {
-    font-family: "LXGW WenKai Screen", system-ui, -apple-system, sans-serif !important;
+/* 过长的独立公式保留原始大小，并在公式区域内部横向滚动。 */
+.vp-doc mjx-container[display="true"] {
+  max-width: 100%;
+  overflow-x: auto;
+  overflow-y: hidden;
+  padding: 0.25em 0;
 }

@@ -3,6 +3,8 @@
   --vp-c-brand-1: #18794e;
   --vp-c-brand-2: #299764;
   --vp-c-brand-3: #30a46c;
+  --vp-font-family-base: LXGW WenKai Screen, system-ui, -apple-system, sans-serif;
+  --vp-font-family-mono: LXGW WenKai Screen, monospace;
 }
 
 .dark {
@@ -52,7 +54,7 @@
   transform: translateY(-5px);
 }
 
-@font-face {
+/* @font-face {
   font-family: 霞鹜文楷;
   src: url(https://www.luogu.com.cn/fe/api/problem/downloadAttachment/sxbs7wgi);
   font-weight: 400;
@@ -81,4 +83,4 @@ body
   font-family:
     "Font Awesome 6 Free", "Font Awesome 5 Free", FontAwesome !important;
   font-weight: 900 !important;
-}
+} */
